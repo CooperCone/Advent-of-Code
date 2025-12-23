@@ -13,6 +13,7 @@ day05 = "advent.day05.day05:day05"
 day06 = "advent.day06.day06:day06"
 day07 = "advent.day07.day07:day07"
 day08 = "advent.day08.day08:day08"
+day09 = "advent.day09.day09:day09"
 
 [tool.setuptools]
 packages = ["advent"]
